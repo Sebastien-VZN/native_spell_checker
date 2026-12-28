@@ -5,10 +5,9 @@
 /// [DefaultSpellCheckService].
 library;
 
-import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart' show RenderEditable;
 import 'package:flutter/services.dart';
-
+import 'package:material_ui/material_ui.dart';
 import 'package:native_spell_checker/src/native_spell_check_service.dart';
 
 export 'package:flutter/widgets.dart' show SpellCheckConfiguration;

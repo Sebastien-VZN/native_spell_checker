@@ -2,8 +2,8 @@ import 'dart:ffi';
 import 'dart:isolate';
 
 import 'package:ffi/ffi.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:native_spell_checker/src/native_spell_check_backend.dart';
 import 'package:win32/win32.dart';
 

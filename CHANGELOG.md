@@ -4,6 +4,11 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+## 0.5.0
+- **BREAKING**: text fields and context menu now use `material_ui` instead of the Material library deprecated in Flutter 3.47. The app must use `material_ui` as well.
+- Requires Flutter `>=3.47.0` and Dart `^3.13.0`.
+- Example app aligned to the Flutter 3.50.4 Android matrix: AGP `9.3.1`, Kotlin Gradle Plugin `2.4.20`, Gradle wrapper `9.5.0`.
+
 ## 0.4.4
 - Update changelog
 

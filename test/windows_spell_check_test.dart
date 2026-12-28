@@ -4,9 +4,8 @@ import 'package:ffi/ffi.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter/widgets.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:win32/win32.dart';
-
 import 'package:native_spell_checker/native_spell_checker.dart';
+import 'package:win32/win32.dart';
 
 /// Calls Win32 `GetUserDefaultLocaleName` directly (no COM) to obtain the
 /// authoritative system-default language tag — the same Win32 API the plugin

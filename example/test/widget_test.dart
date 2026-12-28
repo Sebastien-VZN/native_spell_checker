@@ -3,7 +3,7 @@
 import 'dart:io' show Platform;
 
 import 'package:example/main.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:native_spell_checker/native_spell_checker.dart';
 

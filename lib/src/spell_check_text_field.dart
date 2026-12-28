@@ -1,10 +1,9 @@
 import 'dart:io' show Platform;
 
 import 'package:flutter/gestures.dart' show kSecondaryButton;
-import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart' show RenderEditable;
 import 'package:flutter/services.dart';
-
+import 'package:material_ui/material_ui.dart';
 import 'package:native_spell_checker/native_spell_checker.dart';
 
 // ---------------------------------------------------------------------------
